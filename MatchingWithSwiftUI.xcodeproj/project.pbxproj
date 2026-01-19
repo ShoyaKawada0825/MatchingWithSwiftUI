@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		D377C6AC2F1E0413007E60A8 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = D377C6AB2F1E0413007E60A8 /* User.swift */; };
 		D3A926BE2E3A82CC0027BA0A /* MatchingWithSwiftUIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A926BD2E3A82CC0027BA0A /* MatchingWithSwiftUIApp.swift */; };
 		D3A926C02E3A82CC0027BA0A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A926BF2E3A82CC0027BA0A /* ContentView.swift */; };
 		D3A926C22E3A82CD0027BA0A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D3A926C12E3A82CD0027BA0A /* Assets.xcassets */; };
@@ -16,6 +17,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		D377C6AB2F1E0413007E60A8 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
 		D3A926BA2E3A82CC0027BA0A /* MatchingWithSwiftUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MatchingWithSwiftUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D3A926BD2E3A82CC0027BA0A /* MatchingWithSwiftUIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchingWithSwiftUIApp.swift; sourceTree = "<group>"; };
 		D3A926BF2E3A82CC0027BA0A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -36,6 +38,14 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		D377C6AA2F1E03CD007E60A8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D377C6AB2F1E0413007E60A8 /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
 		D3A926B12E3A82CC0027BA0A = {
 			isa = PBXGroup;
 			children = (
@@ -56,6 +66,7 @@
 			isa = PBXGroup;
 			children = (
 				D3A926BD2E3A82CC0027BA0A /* MatchingWithSwiftUIApp.swift */,
+				D377C6AA2F1E03CD007E60A8 /* Models */,
 				D3A926BF2E3A82CC0027BA0A /* ContentView.swift */,
 				D3A926CB2E3A83E60027BA0A /* ListView.swift */,
 				D3A926CD2E44FF610027BA0A /* CardView.swift */,
@@ -146,6 +157,7 @@
 				D3A926C02E3A82CC0027BA0A /* ContentView.swift in Sources */,
 				D3A926BE2E3A82CC0027BA0A /* MatchingWithSwiftUIApp.swift in Sources */,
 				D3A926CE2E44FF610027BA0A /* CardView.swift in Sources */,
+				D377C6AC2F1E0413007E60A8 /* User.swift in Sources */,
 				D3A926CC2E3A83E60027BA0A /* ListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
